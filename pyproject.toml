@@ -1,0 +1,8 @@
+[project]
+name = "sitemapgen"
+version = "0.1.0"
+description = "Sitemap generator for websites which don't have sitemap.xml"
+dependencies = ["playwright"]
+
+[project.scripts]
+sitemapgen = "sitemapgen.cli:main"
